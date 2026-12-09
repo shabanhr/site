@@ -1,6 +1,6 @@
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
-import { RootProviders } from "@/components/providers";
+import { ThemeProvider } from "@/components/theme-provider";
 import { fontHeading, fontMono, fontSans } from "@/lib/fonts";
 import { constructMetadata } from "@/lib/metadata";
 import { cn } from "@/lib/utils";
@@ -11,17 +11,15 @@ export const metadata = constructMetadata({
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${fontSans.variable} ${fontHeading.variable} ${fontMono.variable} bg-background text-foreground overscroll-none font-sans antialiased`}
       >
-        <RootProviders
-          themeProps={{
-            attribute: "class",
-            defaultTheme: "dark",
-          }}
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="dark"
+          disableTransitionOnChange={true}
         >
-          {/* <SiteHeader /> */}
           <main
             className={cn(
               "site-container relative grow",
@@ -31,7 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           >
             {children}
           </main>
-        </RootProviders>
+        </ThemeProvider>
         <Analytics />
       </body>
     </html>
