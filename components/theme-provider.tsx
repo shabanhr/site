@@ -1,7 +1,7 @@
 "use client";
 
-import * as React from "react";
 import { ThemeProvider as NextThemesProvider, useTheme } from "next-themes";
+import * as React from "react";
 
 function ThemeShortcut() {
   const { setTheme, resolvedTheme } = useTheme();
@@ -43,9 +43,9 @@ export function ThemeProvider({
     <NextThemesProvider
       attribute="class"
       defaultTheme="system"
-      enableSystem
       disableTransitionOnChange
       enableColorScheme
+      enableSystem
       {...props}
     >
       <ThemeShortcut />
