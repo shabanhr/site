@@ -129,9 +129,6 @@
       /* Firefox */
     }
   }
-  .site-container {
-    @apply mx-auto w-full max-w-2xl;
-  }
 
   .cpx {
     @apply px-4 lg:px-6;
