@@ -7,7 +7,7 @@ import { fontHeading, fontMono, fontSans } from "@/lib/fonts";
 import { constructMetadata } from "@/lib/metadata";
 
 export const metadata = constructMetadata({
-  canonicalUrl: "/",
+  url: "/",
 });
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -34,7 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <div className="border-border/30 absolute inset-y-0 h-full w-7xl border-x" />
             </div>
 
-            <div className="mx-auto flex min-h-screen w-full max-w-xl flex-col justify-between border-x">
+            <div className="mx-auto flex min-h-screen w-full max-w-2xl flex-col justify-between border-x">
               <main className="flex-1">{children}</main>
               <Footer />
             </div>

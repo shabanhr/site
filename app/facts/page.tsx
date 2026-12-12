@@ -46,7 +46,7 @@ const facts = [
 ];
 
 export const metadata = constructMetadata({
-  canonicalUrl: "/facts",
+  url: "/facts",
   description: "A running list of things that are true about Shaban Haider.",
   title: "Facts",
 });
