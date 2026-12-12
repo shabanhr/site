@@ -1,6 +1,7 @@
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { cn } from "cn";
+import { Footer } from "@/components/footer";
 import { ThemeProvider } from "@/components/theme-provider";
 import { fontHeading, fontMono, fontSans } from "@/lib/fonts";
 import { constructMetadata } from "@/lib/metadata";
@@ -25,17 +26,19 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           defaultTheme="dark"
           disableTransitionOnChange={true}
         >
-          <main className="relative flex w-full flex-col justify-between overflow-hidden">
+          <div className="relative flex w-full flex-col justify-between overflow-hidden">
             <div className="pointer-events-none absolute inset-0 flex justify-center">
               <div className="border-border/75 absolute inset-y-0 h-full w-3xl border-x" />
               <div className="border-border/60 absolute inset-y-0 h-full w-4xl border-x" />
               <div className="border-border/45 absolute inset-y-0 h-full w-6xl border-x" />
               <div className="border-border/30 absolute inset-y-0 h-full w-7xl border-x" />
             </div>
+
             <div className="mx-auto flex min-h-screen w-full max-w-xl flex-col justify-between border-x">
-              {children}
+              <main className="flex-1">{children}</main>
+              <Footer />
             </div>
-          </main>
+          </div>
         </ThemeProvider>
         <Analytics />
       </body>
