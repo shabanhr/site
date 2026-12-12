@@ -5,3 +5,5 @@ export const SITE_DESCRIPTION =
 
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://shabanhaider.com";
+
+export const PORTAIT_URL = `https://github.com/${SOCIAL_HANDLE}.png`;

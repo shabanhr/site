@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SOCIAL_HANDLE } from "@/config";
+import { profilePageJsonLd } from "@/config/json-ld";
 
 const START_YEAR = 2023;
 
@@ -50,6 +51,9 @@ export default function Home() {
 
   return (
     <div className="flex h-full flex-col">
+      <script type="application/ld+json">
+        {JSON.stringify(profilePageJsonLd)}
+      </script>
       <div className="cpx border-b py-6">
         <h1 className="font-heading tracking-wider">Shaban Haider</h1>
       </div>
