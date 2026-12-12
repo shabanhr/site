@@ -4,6 +4,7 @@ import {
   SITE_NAME,
   SITE_URL,
   SOCIAL_HANDLE,
+  SOCIAL_LINKS,
 } from "@/config";
 
 const [givenName, ...familyNameParts] = SITE_NAME.split(" ");
@@ -54,12 +55,7 @@ export const profilePageJsonLd = {
     },
     image: [PORTAIT_URL],
     url: SITE_URL,
-    sameAs: [
-      `https://x.com/${SOCIAL_HANDLE}`,
-      "https://www.linkedin.com/in/sshahaider",
-      `https://github.com/${SOCIAL_HANDLE}`,
-      `https://www.youtube.com/@${SOCIAL_HANDLE}`,
-    ],
+    sameAs: Object.values(SOCIAL_LINKS),
   },
   primaryImageOfPage: {
     "@id": `${SITE_URL}/#portrait`,
