@@ -9,7 +9,7 @@ export function SiteHeader() {
   const isHome = usePathname() === "/";
 
   return (
-    <header className="cpx flex items-center justify-between py-12">
+    <header className="cpx flex items-center justify-between py-16">
       {isHome ? (
         <h1 className="font-heading font-medium tracking-wider">{SITE_NAME}</h1>
       ) : (
