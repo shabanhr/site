@@ -35,12 +35,21 @@ export function SiteNav() {
   const handlePointerLeave = useCallback(() => setHovered(null), []);
 
   const handleFocus = useCallback((event: FocusEvent<HTMLAnchorElement>) => {
-    if (event.currentTarget.matches(":focus-visible")) {
-      setHovered(null);
-      setFocused(event.currentTarget.pathname);
+    if (!event.currentTarget.matches(":focus-visible")) {
+      setFocused(null);
+      return;
     }
+    setHovered(null);
+    setFocused(event.currentTarget.pathname);
   }, []);
-  const handleBlur = useCallback(() => setFocused(null), []);
+  const handleBlur = useCallback((event: FocusEvent<HTMLAnchorElement>) => {
+    const next = event.relatedTarget;
+    const nav = event.currentTarget.parentElement;
+    if (next instanceof Node && nav?.contains(next)) {
+      return;
+    }
+    setFocused(null);
+  }, []);
 
   useLayoutEffect(() => {
     const pill = pillRef.current;
