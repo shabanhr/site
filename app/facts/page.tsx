@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { constructMetadata } from "@/lib/metadata";
 
 const facts = [
@@ -53,30 +52,16 @@ export const metadata = constructMetadata({
 
 export default function FactsPage() {
   return (
-    <div className="flex h-full flex-col">
-      <div className="cpx flex flex-col space-y-4 py-16">
-        <Link
-          className="text-muted-foreground hover:text-foreground w-fit text-sm transition-colors"
-          href="/"
-        >
-          Home
-        </Link>
-        <h1 className="font-heading font-medium tracking-tight">Facts</h1>
-        <p className="text-muted-foreground leading-relaxed">
+    <div className="flex h-full flex-col gap-16">
+      <div className="cpx">
+        <p className="text-muted-foreground">
           Things that are true about me. None of them are ranked.
         </p>
       </div>
-
-      <div className="cpx border-y border-dashed py-2">
-        <h2 className="font-heading font-medium tracking-tight">
-          {facts.length} things
-        </h2>
-      </div>
-
       <ol>
         {facts.map((fact, index) => (
           <li
-            className="hover:bg-muted dark:hover:bg-muted/60 cpx flex items-baseline gap-4 border-b border-dashed py-4 transition-colors"
+            className="cpx flex items-baseline gap-4 border-b border-dashed py-4"
             key={fact}
           >
             <span
