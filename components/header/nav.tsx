@@ -93,7 +93,9 @@ export function SiteNav() {
           className={cn(
             "text-muted-foreground relative rounded px-2.5 py-1 text-sm font-medium",
             "hover:text-foreground focus-visible:text-foreground aria-[current]:text-foreground",
-            "before:absolute before:inset-x-0 before:-inset-y-1.5 motion-safe:transition-colors motion-safe:duration-160"
+            "motion-safe:transition-colors motion-safe:duration-160",
+            // expanded hit area
+            "before:absolute before:inset-x-0 before:-inset-y-1.5"
           )}
           href={item.href}
           key={item.href}
