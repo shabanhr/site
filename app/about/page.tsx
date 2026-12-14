@@ -1,3 +1,4 @@
+import { Education } from "@/components/about/education";
 import { Projects } from "@/components/about/projects";
 import { constructMetadata } from "@/lib/metadata";
 
@@ -19,6 +20,7 @@ export default function AboutPage() {
         <p>Below is a fuller picture of the projects I’ve built.</p>
       </div>
       <Projects />
+      <Education />
     </div>
   );
 }
