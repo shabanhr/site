@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Projects } from "@/components/projects";
+import { ActiveProjects } from "@/components/projects/active-projects";
 import { profilePageJsonLd } from "@/config/json-ld";
 
 export default function Home() {
@@ -40,7 +40,7 @@ export default function Home() {
           .
         </p>
       </div>
-      <Projects />
+      <ActiveProjects />
     </div>
   );
 }

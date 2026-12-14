@@ -1,3 +1,7 @@
+import { EfferdIcon } from "@/components/projects/efferd-icon";
+import { IlhafIcon } from "@/components/projects/ilhaf-icon";
+import { XpodexIcon } from "@/components/projects/xpodex-icon";
+
 export const SOCIAL_HANDLE = "shabanhr";
 export const SITE_NAME = "Shaban Haider";
 export const SITE_DESCRIPTION =
@@ -17,6 +21,7 @@ export const SOCIAL_LINKS = {
 
 export interface Project {
   description: string;
+  icon?: React.ComponentType<React.SVGProps<SVGSVGElement>>;
   id: string;
   name: string;
   status: "active" | "inactive" | "archived";
@@ -27,21 +32,31 @@ export const PROJECTS: Project[] = [
   {
     id: "efferd",
     name: "Efferd",
-    description: "shadcn/ui components and blocks for modern web apps.",
+    description: "shadcn/ui blocks for modern web apps.",
     url: "https://ui.efferd.com",
+    icon: EfferdIcon,
+    status: "active",
+  },
+  {
+    id: "xpodex",
+    name: "Xpodex",
+    description: "A modern platform to run fitness businesses.",
+    url: "https://xpodex.com",
+    icon: XpodexIcon,
     status: "active",
   },
   {
     id: "ilhaf",
     name: "Ilhaf",
-    description: "An online diary where reciters find content to recite.",
+    description: "An online diary for Islamic reciters.",
     url: "https://ilhaf.com",
+    icon: IlhafIcon,
     status: "active",
   },
   {
     id: "shhaz",
     name: "Shhaz",
-    description: "Explore millions of names, meanings, origins, and more.",
+    description: "A database of names and their meanings.",
     url: "https://shhaz.com",
     status: "inactive",
   },
