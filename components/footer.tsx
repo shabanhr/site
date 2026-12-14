@@ -25,7 +25,7 @@ const footerLinks = [
 
 export function SiteFooter() {
   return (
-    <footer className="text-muted-foreground cpx flex py-4">
+    <footer className="text-muted-foreground cpx flex py-16">
       {footerLinks.map((link) => (
         <Button
           key={link.id}
@@ -33,7 +33,6 @@ export function SiteFooter() {
           rel="noopener noreferrer"
           render={<Link href={link.href} target="_blank" />}
           size="icon-sm"
-          variant="ghost"
         >
           <link.icon aria-label={link.id} className="size-3.5" />
         </Button>
