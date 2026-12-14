@@ -1,21 +1,22 @@
-import { cn } from "cn";
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { SiteNav } from "@/components/header/nav";
 import { SITE_NAME } from "@/config";
 
 export function SiteHeader() {
+  const isHome = usePathname() === "/";
+
   return (
     <header className="cpx flex items-center justify-between py-12">
-      <Link
-        className={cn(
-          "font-heading relative font-medium tracking-wider",
-          // expanded hit area
-          "before:absolute before:inset-x-0 before:-inset-y-1.5"
-        )}
-        href="/"
-      >
-        {SITE_NAME}
-      </Link>
+      {isHome ? (
+        <h1 className="font-heading font-medium tracking-wider">{SITE_NAME}</h1>
+      ) : (
+        <Link className="font-heading font-medium tracking-wider" href="/">
+          {SITE_NAME}
+        </Link>
+      )}
       <SiteNav />
     </header>
   );
