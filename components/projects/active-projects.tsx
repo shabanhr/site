@@ -24,10 +24,10 @@ export function ActiveProjects() {
 function ActiveProjectCard({ project }: { project: Project }) {
   return (
     <div className="grid grid-cols-[0.25fr_1fr]">
-      <div className="text-foreground/80 flex items-center gap-4">
+      <div className="text-foreground/85 flex items-center gap-4">
         {!!project.icon && <project.icon className="size-4" />}
         <Link
-          className="font-heading font-medium tracking-wider underline decoration-[0.25px] underline-offset-4"
+          className="font-heading link-underline font-medium tracking-wider"
           href={project.url ?? "/"}
           target="_blank"
         >

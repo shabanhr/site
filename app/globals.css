@@ -133,4 +133,8 @@
   .cpx {
     @apply px-5 lg:px-8;
   }
+
+  .link-underline {
+    @apply underline decoration-[0.25px] underline-offset-4;
+  }
 }
