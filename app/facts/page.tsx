@@ -76,7 +76,7 @@ export default function FactsPage() {
       <ol>
         {facts.map((fact, index) => (
           <li
-            className="hover:bg-accent dark:hover:bg-accent/60 cpx flex items-baseline gap-4 border-b border-dashed py-4 transition-colors"
+            className="hover:bg-muted dark:hover:bg-muted/60 cpx flex items-baseline gap-4 border-b border-dashed py-4 transition-colors"
             key={fact}
           >
             <span
