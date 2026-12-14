@@ -8,9 +8,7 @@ export default function Home() {
       <script type="application/ld+json">
         {JSON.stringify(profilePageJsonLd)}
       </script>
-      <div className="cpx py-6">
-        <h1 className="font-heading tracking-wider">Shaban Haider</h1>
-      </div>
+
       <div className="cpx text-muted-foreground flex flex-1 flex-col justify-center space-y-4 py-6">
         <p className="leading-relaxed">
           A Software Engineer from Pakistan. I work mostly on frounted/design
