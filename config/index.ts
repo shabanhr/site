@@ -15,33 +15,43 @@ export const SOCIAL_LINKS = {
   x: `https://x.com/${SOCIAL_HANDLE}`,
 } as const;
 
-export const WORK_EXPERIENCES = [
+export interface Project {
+  description: string;
+  id: string;
+  name: string;
+  status: "active" | "inactive" | "archived";
+  url?: string;
+}
+
+export const PROJECTS: Project[] = [
   {
-    title: "Efferd",
-    tagline: "latest one",
-    description:
-      "A collection of components/blocks build using shadcn/ui for building modern web applications.",
+    id: "efferd",
+    name: "Efferd",
+    description: "shadcn/ui components and blocks for modern web apps.",
     url: "https://ui.efferd.com",
+    status: "active",
   },
   {
-    title: "Ambassador at 21st Dev",
-    tagline: "joind in Fed 2025",
+    id: "ilhaf",
+    name: "Ilhaf",
+    description: "An online diary where reciters find content to recite.",
+    url: "https://ilhaf.com",
+    status: "active",
+  },
+  {
+    id: "shhaz",
+    name: "Shhaz",
+    description: "Explore millions of names, meanings, origins, and more.",
+    url: "https://shhaz.com",
+    status: "inactive",
+  },
+];
+
+export const WORK_EXPERIENCES = [
+  {
+    name: "Ambassador at 21st Dev",
     description:
       "I am an ambassador at 21st.dev. I contribute to the community by sharing my components and knowledge with others.",
     url: `https://21st.dev/community/${SOCIAL_HANDLE}`,
-  },
-  {
-    title: "Ilhaf",
-    tagline: "acquired",
-    description:
-      "Ilhaf is an online diary for reciters. where reciters can find all the content they need to recite.",
-    url: "https://ilhaf.com",
-  },
-  {
-    title: "Shhaz",
-    tagline: "built when I was 15",
-    description:
-      "shhaz.com - Explore millions of names with their origin, meaning, gender, pronunciation, lucky number, and more.",
-    url: "https://shhaz.com",
   },
 ];

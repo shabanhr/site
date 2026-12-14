@@ -1,5 +1,6 @@
 import {
   PORTAIT_URL,
+  PROJECTS,
   SITE_DESCRIPTION,
   SITE_NAME,
   SITE_URL,
@@ -10,27 +11,6 @@ import {
 const [givenName, ...familyNameParts] = SITE_NAME.split(" ");
 const familyName = familyNameParts.join(" ");
 const personId = `${SITE_URL}/#person`;
-
-const projects = [
-  {
-    name: "Efferd",
-    description:
-      "A collection of components and blocks built with shadcn/ui for modern web applications.",
-    url: "https://ui.efferd.com",
-  },
-  {
-    name: "Ilhaf",
-    description:
-      "An online diary for reciters, with the content they need to recite.",
-    url: "https://ilhaf.com",
-  },
-  {
-    name: "Shhaz",
-    description:
-      "Explore millions of names with their origin, meaning, gender, pronunciation, lucky number, and more.",
-    url: "https://shhaz.com",
-  },
-];
 
 export const profilePageJsonLd = {
   "@context": "https://schema.org",
@@ -66,7 +46,7 @@ export const profilePageJsonLd = {
     width: 460,
     height: 460,
   },
-  hasPart: projects.map((project) => ({
+  hasPart: PROJECTS.map((project) => ({
     "@type": "SoftwareSourceCode" as const,
     name: project.name,
     description: project.description,

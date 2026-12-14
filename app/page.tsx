@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Projects } from "@/components/projects";
 import { profilePageJsonLd } from "@/config/json-ld";
 
 export default function Home() {
@@ -7,7 +8,7 @@ export default function Home() {
       <script type="application/ld+json">
         {JSON.stringify(profilePageJsonLd)}
       </script>
-      <div className="cpx border-b py-6">
+      <div className="cpx py-6">
         <h1 className="font-heading tracking-wider">Shaban Haider</h1>
       </div>
       <div className="cpx text-muted-foreground flex flex-1 flex-col justify-center space-y-4 py-6">
@@ -41,6 +42,7 @@ export default function Home() {
           .
         </p>
       </div>
+      <Projects />
     </div>
   );
 }
