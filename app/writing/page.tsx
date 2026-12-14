@@ -8,11 +8,12 @@ export const metadata = constructMetadata({
 
 export default function WritingPage() {
   return (
-    <div className="flex h-full flex-col">
-      <h1 className="font-heading font-medium tracking-tight">Writing</h1>
-      <p className="text-muted-foreground leading-relaxed">
-        Writing by Shaban Haider
-      </p>
+    <div className="flex h-full flex-col gap-16">
+      <div className="cpx">
+        <p className="text-muted-foreground">
+          Nothing here yet. I’ll bring the first piece soon.
+        </p>
+      </div>
     </div>
   );
 }
