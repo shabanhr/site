@@ -1,7 +1,7 @@
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { cn } from "cn";
-import { Footer } from "@/components/footer";
+import { SiteFooter } from "@/components/footer";
 import { ThemeProvider } from "@/components/theme-provider";
 import { fontHeading, fontMono, fontSans } from "@/lib/fonts";
 import { constructMetadata } from "@/lib/metadata";
@@ -36,7 +36,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 
             <div className="mx-auto flex min-h-screen w-full max-w-2xl flex-col justify-between border-x">
               <main className="flex-1">{children}</main>
-              <Footer />
+              <SiteFooter />
             </div>
           </div>
         </ThemeProvider>

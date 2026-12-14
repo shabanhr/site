@@ -23,7 +23,7 @@ const footerLinks = [
   },
 ];
 
-export function Footer() {
+export function SiteFooter() {
   return (
     <footer className="text-muted-foreground cpx flex py-4">
       {footerLinks.map((link) => (
