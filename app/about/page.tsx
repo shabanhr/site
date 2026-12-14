@@ -1,3 +1,4 @@
+import { Projects } from "@/components/about/projects";
 import { constructMetadata } from "@/lib/metadata";
 
 export const metadata = constructMetadata({
@@ -8,11 +9,16 @@ export const metadata = constructMetadata({
 
 export default function AboutPage() {
   return (
-    <div className="flex h-full flex-col">
-      <h1 className="font-heading font-medium tracking-tight">About</h1>
-      <p className="text-muted-foreground leading-relaxed">
-        Things that are true about me. None of them are ranked.
-      </p>
+    <div className="flex h-full flex-col gap-16">
+      <div className="cpx text-foreground/85 flex flex-col gap-4">
+        <p>
+          My work sits at the intersection of design and engineering. I care
+          about craft, speed, and the details that make software feel
+          considered.
+        </p>
+        <p>Below is a fuller picture of the projects I’ve built.</p>
+      </div>
+      <Projects />
     </div>
   );
 }

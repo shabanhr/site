@@ -1,6 +1,8 @@
-import { EfferdIcon } from "@/components/projects/efferd-icon";
-import { IlhafIcon } from "@/components/projects/ilhaf-icon";
-import { XpodexIcon } from "@/components/projects/xpodex-icon";
+import { EfferdIcon } from "@/components/icons/efferd-icon";
+import { IlhafIcon } from "@/components/icons/ilhaf-icon";
+import { PhectorIcon } from "@/components/icons/phector-icon";
+import { ShhazIcon } from "@/components/icons/shhaz-icon";
+import { XpodexIcon } from "@/components/icons/xpodex-icon";
 
 export const SOCIAL_HANDLE = "shabanhr";
 export const SITE_NAME = "Shaban Haider";
@@ -24,7 +26,7 @@ export interface Project {
   icon?: React.ComponentType<React.SVGProps<SVGSVGElement>>;
   id: string;
   name: string;
-  status: "active" | "inactive" | "archived";
+  status: "active" | "archived";
   url?: string;
 }
 
@@ -57,8 +59,15 @@ export const PROJECTS: Project[] = [
     id: "shhaz",
     name: "Shhaz",
     description: "A database of names and their meanings.",
-    url: "https://shhaz.com",
-    status: "inactive",
+    icon: ShhazIcon,
+    status: "archived",
+  },
+  {
+    id: "phector",
+    name: "Phector",
+    description: "A platform for multiple online stores.",
+    icon: PhectorIcon,
+    status: "archived",
   },
 ];
 

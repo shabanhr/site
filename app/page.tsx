@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ActiveProjects } from "@/components/projects/active-projects";
+import { ActiveProjects } from "@/components/active-projects";
 import { SOCIAL_LINKS } from "@/config";
 import { profilePageJsonLd } from "@/config/json-ld";
 
@@ -10,7 +10,7 @@ export default function Home() {
         {JSON.stringify(profilePageJsonLd)}
       </script>
 
-      <div className="cpx text-foreground/85 flex flex-1 flex-col justify-center space-y-4">
+      <div className="cpx text-foreground/85 flex flex-1 flex-col justify-center gap-4">
         <p>
           A software engineer from Pakistan working somewhere between design and
           code. You’ll find me doing both in the same file.
