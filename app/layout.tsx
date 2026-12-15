@@ -28,7 +28,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           disableTransitionOnChange={true}
         >
           <div className="relative flex w-full flex-col justify-between overflow-hidden">
-            <div className="pointer-events-none absolute inset-0 flex justify-center">
+            <div className="pointer-events-none absolute inset-0 flex justify-center max-md:hidden">
               <div className="border-border/75 absolute inset-y-0 h-full w-3xl border-x" />
               <div className="border-border/60 absolute inset-y-0 h-full w-4xl border-x" />
               <div className="border-border/45 absolute inset-y-0 h-full w-6xl border-x" />
