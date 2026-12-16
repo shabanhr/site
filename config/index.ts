@@ -70,12 +70,3 @@ export const PROJECTS: Project[] = [
     status: "archived",
   },
 ];
-
-export const WORK_EXPERIENCES = [
-  {
-    name: "Ambassador at 21st Dev",
-    description:
-      "I am an ambassador at 21st.dev. I contribute to the community by sharing my components and knowledge with others.",
-    url: `https://21st.dev/community/${SOCIAL_HANDLE}`,
-  },
-];
