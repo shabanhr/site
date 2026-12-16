@@ -12,7 +12,7 @@ export default function Home() {
 
       <div className="cpx text-foreground/85 flex flex-1 flex-col justify-center gap-4">
         <p>
-          A software engineer from Pakistan working somewhere between design and
+          A design engineer from Pakistan working somewhere between design and
           code. You’ll find me doing both in the same file.
         </p>
         <p>

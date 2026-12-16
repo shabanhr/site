@@ -16,7 +16,7 @@ export const profilePageJsonLd = {
   "@context": "https://schema.org",
   "@id": `${SITE_URL}/#profilepage`,
   "@type": "ProfilePage" as const,
-  name: `${SITE_NAME} — Software Engineer`,
+  name: `${SITE_NAME} — Design Engineer`,
   description: SITE_DESCRIPTION,
   url: SITE_URL,
   mainEntity: {
@@ -26,8 +26,8 @@ export const profilePageJsonLd = {
     givenName,
     familyName,
     alternateName: `@${SOCIAL_HANDLE}`,
-    description: "Software engineer and designer from Pakistan.",
-    jobTitle: "Software Engineer",
+    description: "Design engineer from Pakistan.",
+    jobTitle: "Design Engineer",
     knowsAbout: ["Software engineering", "Full stack development", "Design"],
     nationality: {
       "@type": "Country" as const,
