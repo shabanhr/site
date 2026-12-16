@@ -37,7 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 
             <div className="mx-auto flex min-h-screen w-full max-w-2xl flex-col justify-between border-x">
               <SiteHeader />
-              <main className="flex-1">{children}</main>
+              <main className="flex flex-1 flex-col">{children}</main>
               <SiteFooter />
             </div>
           </div>
