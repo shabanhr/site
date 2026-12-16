@@ -53,7 +53,7 @@ function WorkCard({ work }: { work: Work }) {
       <div className="flex min-w-0 flex-1 flex-col gap-3">
         <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-6">
           <div className="flex flex-col gap-1">
-            <h3 className="font-heading text-foreground/90 font-medium tracking-wider">
+            <h3 className="font-heading text-foreground/85 font-medium tracking-wider">
               {work.company}
             </h3>
             <p className="text-muted-foreground text-sm">{work.role}</p>
