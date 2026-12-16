@@ -13,7 +13,7 @@ export const metadata = constructMetadata({
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html data-scroll-behavior="smooth" lang="en" suppressHydrationWarning>
       <body
         className={cn(
           fontSans.variable,
