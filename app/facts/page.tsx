@@ -58,10 +58,10 @@ export default function FactsPage() {
           Things that are true about me. None of them are ranked.
         </p>
       </div>
-      <ol>
+      <ol className="cpx">
         {facts.map((fact, index) => (
           <li
-            className="cpx flex items-baseline gap-4 border-b border-dashed py-4"
+            className="flex items-baseline gap-4 border-b py-4 last:border-b-0"
             key={fact}
           >
             <span
