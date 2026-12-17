@@ -10,7 +10,7 @@ That was Phector. I built it, and it never launched. This is the story.
 
 ## How it started
 
-In 2025, right around the time I was leaving my design engineer role at Multi-Techno, my boss Muhammad asked if I was down to start something together. He had a plan, and more importantly, he had a client.
+In 2025, right around the time I was leaving my design engineer role at [Multi-Techno](https://www.multi-techno.com/), my boss Muhammad asked if I was down to start something together. He had a plan, and more importantly, he had a client.
 
 His client was using an ERP system to manage multiple projects across multiple platforms. Muhammad told him we were going to build something new and asked if he'd be our first customer. He said yes.
 
@@ -26,13 +26,13 @@ I said yes anyway. I was excited to build something new, and I didn't think to a
 
 I had never built a full platform before, and I didn't really know how. So I learned as I went, one thing after another.
 
-I used Turborepo because there would be two apps, one for marketing and one for the platform itself. Drizzle ORM handled the database, Better Auth handled auth, and Neon gave me Postgres. Resend sent the emails, and Cloudflare R2 stored the files. For the interface, shadcn/ui, of course.
+I used [Turborepo](https://turborepo.dev) because there would be two apps, one for marketing and one for the platform itself. [Drizzle ORM](https://orm.drizzle.team) handled the database, [Better Auth](https://www.better-auth.com) handled auth, and [Neon](https://neon.com) gave me Postgres. [Resend](https://resend.com) sent the emails, and [Cloudflare R2](https://www.cloudflare.com/products/r2/) stored the files. For the interface, [shadcn/ui](https://ui.shadcn.com), of course.
 
 It took me about three to four months. By the end, it had the Shopify integration, the API integration, and a proper workflow for other platforms to plug into. We also planned really good pricing, the best in the market.
 
 ## Where I went wrong
 
-Before writing real code, I designed the logo myself. Yes, the same one you saw in my projects section. I was inspired by how Vercel designs things, and I wanted Phector to feel that polished from day one.
+Before writing real code, I designed the logo myself. Yes, the same one you saw in my projects section. I was inspired by how [Vercel](https://vercel.com) designs things, and I wanted Phector to feel that polished from day one.
 
 That's where the trouble started. I was obsessed with the design. I kept polishing when I should have been shipping. And here's the thing: it wasn't necessary. At that stage, our client didn't need something beautiful. He needed something that should just work.
 
