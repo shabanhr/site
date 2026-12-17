@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { formatWritingDate, getWritings } from "@/content/writing/posts";
+import { getWritings } from "@/content/writing/posts";
 import { constructMetadata } from "@/lib/metadata";
 
 export const metadata = constructMetadata({
@@ -13,29 +13,22 @@ export default function WritingPage() {
 
   return (
     <div className="flex h-full flex-col gap-16">
-      <div className="cpx">
-        <p className="text-muted-foreground">
-          Longer notes on projects. The first one is still a draft.
-        </p>
-      </div>
-      <ul>
+      <ul className="flex flex-col gap-5">
         {writings.map((writing) => (
-          <li className="border-b border-dashed" key={writing.slug}>
+          <li key={writing.slug}>
             <Link
-              className="cpx hover:text-foreground flex flex-col gap-2 py-5"
+              className="cpx flex items-baseline justify-between gap-8"
               href={`/writing/${writing.slug}`}
             >
-              <span className="font-medium">{writing.title}</span>
-              <span className="text-muted-foreground text-sm leading-relaxed">
-                {writing.description}
+              <span className="link-underline text-foreground/85">
+                {writing.title}
               </span>
-              <span className="text-muted-foreground text-sm">
-                <time dateTime={writing.date}>
-                  {formatWritingDate(writing.date)}
-                </time>
-                <span aria-hidden="true"> · </span>
-                {writing.minutes} min read
-              </span>
+              <time
+                className="text-muted-foreground shrink-0 font-mono text-sm"
+                dateTime={writing.date}
+              >
+                {writing.date.slice(0, 4)}
+              </time>
             </Link>
           </li>
         ))}
