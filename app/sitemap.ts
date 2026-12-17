@@ -10,10 +10,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: date,
   }));
 
-  const entries = getWritings().map((writing) => ({
-    url: `${SITE_URL}/writing/${writing.slug}`,
-    lastModified: writing.date,
+  const writings = getWritings().map((writingSlug) => ({
+    url: `${SITE_URL}/writing/${writingSlug.slug}`,
+    lastModified: writingSlug.date,
   }));
 
-  return [...routes, ...entries];
+  return [...routes, ...writings];
 }
