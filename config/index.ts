@@ -26,7 +26,7 @@ export interface Project {
   icon?: React.ComponentType<React.SVGProps<SVGSVGElement>>;
   id: string;
   name: string;
-  status: "active" | "archived";
+  status: "active" | "idle" | "archived";
   url?: string;
 }
 
@@ -45,7 +45,7 @@ export const PROJECTS: Project[] = [
     description: "A modern platform to run fitness businesses.",
     url: "https://xpodex.com",
     icon: XpodexIcon,
-    status: "active",
+    status: "idle",
   },
   {
     id: "ilhaf",
@@ -53,7 +53,7 @@ export const PROJECTS: Project[] = [
     description: "An online diary for Islamic reciters.",
     url: "https://ilhaf.com",
     icon: IlhafIcon,
-    status: "active",
+    status: "idle",
   },
   {
     id: "shhaz",
