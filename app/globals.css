@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "./typeset.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -79,6 +80,13 @@
   }
   ::-webkit-scrollbar-thumb:active {
     @apply bg-muted-foreground/80;
+  }
+}
+
+@layer components {
+  .typeset-writing {
+    --typeset-font-mono: var(--font-geist-mono);
+    --typeset-flow: 1.4em;
   }
 }
 
