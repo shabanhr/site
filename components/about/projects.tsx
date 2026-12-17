@@ -21,7 +21,7 @@ function ProjectCard({ project }: { project: Project }) {
   const nameClassName = "font-heading font-medium tracking-wider";
 
   return (
-    <div className="grid grid-cols-[1fr_auto] border-b py-4 last:border-b-0 max-md:gap-y-1 md:grid-cols-[0.3fr_1fr_0.1fr]">
+    <div className="grid grid-cols-[1fr_auto] border-b py-4 max-md:gap-y-1 md:grid-cols-[0.3fr_1fr_0.1fr]">
       <div
         className={cn(
           "col-start-1 row-start-1 flex items-center gap-4",

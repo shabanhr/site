@@ -48,7 +48,7 @@ export function Work() {
 
 function WorkCard({ work }: { work: Work }) {
   return (
-    <div className="flex gap-4 border-b py-6 first:pt-0 last:border-b-0">
+    <div className="flex gap-4 border-b py-6 first:pt-0">
       {work.icon ? <work.icon aria-hidden className="size-8 shrink-0" /> : null}
       <div className="flex min-w-0 flex-1 flex-col gap-3">
         <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-6">

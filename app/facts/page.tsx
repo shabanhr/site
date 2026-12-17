@@ -60,10 +60,7 @@ export default function FactsPage() {
       </div>
       <ol className="cpx">
         {facts.map((fact, index) => (
-          <li
-            className="flex items-baseline gap-4 border-b py-4 last:border-b-0"
-            key={fact}
-          >
+          <li className="flex items-baseline gap-4 border-b py-4" key={fact}>
             <span
               aria-hidden="true"
               className="text-muted-foreground w-6 shrink-0 font-mono text-xs tabular-nums"

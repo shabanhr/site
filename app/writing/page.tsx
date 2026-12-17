@@ -17,7 +17,7 @@ export default function WritingPage() {
         {writings.map((writing) => (
           <li className="cpx" key={writing.slug}>
             <Link
-              className="flex items-baseline justify-between gap-8 border-b py-4 last:border-b-0"
+              className="flex items-baseline justify-between gap-8 border-b py-4"
               href={`/writing/${writing.slug}`}
             >
               <span className="link-underline font-heading text-foreground/85 font-medium tracking-wider">
