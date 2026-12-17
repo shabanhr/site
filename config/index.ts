@@ -35,7 +35,7 @@ export const PROJECTS: Project[] = [
     id: "efferd",
     name: "Efferd",
     description: "shadcn/ui blocks for modern web apps.",
-    url: "https://ui.efferd.com",
+    url: "https://efferd.com",
     icon: EfferdIcon,
     status: "active",
   },
