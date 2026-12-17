@@ -39,17 +39,17 @@ export default async function WritingEntryPage({
   }
 
   return (
-    <article className="flex h-full flex-col gap-10">
-      <header className="cpx flex flex-col gap-3">
-        <h1 className="font-heading text-3xl font-medium tracking-tight text-balance">
+    <article className="flex h-full flex-col gap-16">
+      <div className="cpx flex flex-col gap-1">
+        <h1 className="font-heading text-lg font-medium tracking-wider">
           {writing.title}
         </h1>
-        <p className="text-muted-foreground text-sm">
+        <p className="text-muted-foreground font-mono text-xs">
           <time dateTime={writing.date}>{formatWritingDate(writing.date)}</time>
           <span aria-hidden="true"> · </span>
           {writing.minutes} min read
         </p>
-      </header>
+      </div>
       <div className="typeset typeset-writing cpx">
         <WritingMarkdown source={writing.body} />
       </div>

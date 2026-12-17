@@ -24,7 +24,7 @@ export default function WritingPage() {
                 {writing.title}
               </span>
               <time
-                className="text-muted-foreground shrink-0 font-mono text-sm"
+                className="text-muted-foreground shrink-0 font-mono"
                 dateTime={writing.date}
               >
                 {writing.date.slice(0, 4)}
