@@ -15,12 +15,12 @@ export default function WritingPage() {
     <div className="flex h-full flex-col gap-16">
       <ul className="flex flex-col gap-5">
         {writings.map((writing) => (
-          <li key={writing.slug}>
+          <li className="cpx" key={writing.slug}>
             <Link
-              className="cpx flex items-baseline justify-between gap-8"
+              className="flex items-baseline justify-between gap-8 border-b py-4 last:border-b-0"
               href={`/writing/${writing.slug}`}
             >
-              <span className="link-underline text-foreground/85">
+              <span className="link-underline font-heading text-foreground/85 font-medium tracking-wider">
                 {writing.title}
               </span>
               <time
