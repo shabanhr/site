@@ -30,6 +30,8 @@ I used [Turborepo](https://turborepo.dev) because there would be two apps, one f
 
 It took me about three to four months. By the end, it had the Shopify integration, the API integration, and a proper workflow for other platforms to plug into. We also planned really good pricing, the best in the market.
 
+![The Phector product page](https://storage.shabanhaider.com/phector-product-page.png)
+
 ## Where I went wrong
 
 Before writing real code, I designed the logo myself. Yes, the same one you saw in my projects section. I was inspired by how [Vercel](https://vercel.com) designs things, and I wanted Phector to feel that polished from day one.
