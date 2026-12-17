@@ -4,16 +4,27 @@ import { MultiTencoIcon } from "@/components/icons/multi-tenco-icon";
 export interface Work {
   company: string;
   description: React.ReactNode;
+  end: string;
   icon?: React.ComponentType<React.SVGProps<SVGSVGElement>>;
-  period: string;
   role: string;
+  start: string;
 }
+
+const periodDate = new Intl.DateTimeFormat("en-US", {
+  month: "short",
+  timeZone: "UTC",
+  year: "numeric",
+});
+
+const formatPeriod = (value: string) =>
+  periodDate.format(new Date(`${value}-01T00:00:00Z`));
 
 export const WORK: Work[] = [
   {
     company: "Multi-Techno",
     role: "Design Engineer",
-    period: "Jan 2025 – Apr 2025",
+    start: "2025-01",
+    end: "2025-04",
     description: (
       <>
         Joined as a Design Engineer intern and was promoted within 15 days.
@@ -39,7 +50,7 @@ export function Work() {
       <h2 className="font-heading font-medium tracking-wide">Work</h2>
       <div className="flex flex-col">
         {WORK.map((entry) => (
-          <WorkCard key={`${entry.company}-${entry.period}`} work={entry} />
+          <WorkCard key={`${entry.company}-${entry.start}`} work={entry} />
         ))}
       </div>
     </div>
@@ -58,12 +69,11 @@ function WorkCard({ work }: { work: Work }) {
             </h3>
             <p className="text-muted-foreground text-sm">{work.role}</p>
           </div>
-          <time
-            className="text-muted-foreground shrink-0 font-mono text-sm font-medium"
-            dateTime="2025-01/2025-04"
-          >
-            {work.period}
-          </time>
+          <p className="text-muted-foreground shrink-0 font-mono text-sm font-medium">
+            <time dateTime={work.start}>{formatPeriod(work.start)}</time>
+            {" – "}
+            <time dateTime={work.end}>{formatPeriod(work.end)}</time>
+          </p>
         </div>
         <p className="text-muted-foreground text-sm leading-relaxed">
           {work.description}
